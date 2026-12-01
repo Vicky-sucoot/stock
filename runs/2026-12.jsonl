@@ -1,0 +1,1 @@
+{"job": "tw_daily", "status": "NOT_UPDATED", "started_at": "2026-12-01T02:42:03.472189+00:00", "finished_at": "2026-12-01T02:42:26.271602+00:00", "data_date": "2026-11-30", "rows": 3459, "message": "TWSE_STOCK_DAY_ALL data_date=2026-11-30 < today=2026-12-01\nTPEX_MAINBOARD_QUOTES data_date=2026-11-30 < today=2026-12-01\nTPEX_3INSTI_DAILY data_date=2026-11-30 < today=2026-12-01"}
