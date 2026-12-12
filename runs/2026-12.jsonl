@@ -50,3 +50,4 @@
 {"job": "tw_daily", "status": "OK", "started_at": "2026-12-12T00:48:56.680308+00:00", "finished_at": "2026-12-12T00:49:19.930095+00:00", "data_date": "2026-12-11", "rows": 3460, "message": null}
 {"job": "tw_daily", "status": "OK", "started_at": "2026-12-12T01:51:37.766491+00:00", "finished_at": "2026-12-12T01:52:02.434058+00:00", "data_date": "2026-12-11", "rows": 3460, "message": null}
 {"job": "tw_daily", "status": "OK", "started_at": "2026-12-12T02:49:17.967310+00:00", "finished_at": "2026-12-12T02:50:19.081441+00:00", "data_date": "2026-12-11", "rows": 3460, "message": null}
+{"job": "tw_daily", "status": "OK", "started_at": "2026-12-12T04:30:47.367728+00:00", "finished_at": "2026-12-12T04:31:10.611134+00:00", "data_date": "2026-12-11", "rows": 3460, "message": null}
