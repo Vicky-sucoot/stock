@@ -81,3 +81,4 @@
 {"job": "tw_daily", "status": "NOT_UPDATED", "started_at": "2026-12-18T15:16:32.575071+00:00", "finished_at": "2026-12-18T15:18:19.204684+00:00", "data_date": "2026-12-18", "rows": 3562, "message": "TWSE_STOCK_DAY_ALL data_date=2026-12-17 < today=2026-12-18"}
 {"job": "tw_daily", "status": "NOT_UPDATED", "started_at": "2026-12-18T15:56:00.315738+00:00", "finished_at": "2026-12-18T15:56:23.823382+00:00", "data_date": "2026-12-18", "rows": 3562, "message": "TWSE_STOCK_DAY_ALL data_date=2026-12-17 < today=2026-12-18"}
 {"job": "tw_daily", "status": "OK", "started_at": "2026-12-18T16:55:34.040064+00:00", "finished_at": "2026-12-18T16:55:59.547342+00:00", "data_date": "2026-12-18", "rows": 3562, "message": null}
+{"job": "tw_daily", "status": "OK", "started_at": "2026-12-18T18:23:03.332673+00:00", "finished_at": "2026-12-18T18:23:27.645807+00:00", "data_date": "2026-12-18", "rows": 3562, "message": null}
